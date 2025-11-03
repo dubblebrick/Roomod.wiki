@@ -1,4 +1,16 @@
-Text Injection
+Triggering Messages
+===
+
+Message Box
+---
+
+Custom message boxes can be created at any time using the method
+
+    RoomodBase.CreateMessageBox(string message)
+
+You can pass a string into the `message` parameter to display it, or pass in an existing or custom localization key. See [Custom Text Injection](custom-text-injection) for details on localization keys.
+
+Custom Text Injection
 ===
 
 The Room games use localization keys to easily make text change depending on the game's language setting. Roomod contains a function hook that allows you to hijack these localization keys and replace them with custom strings per language, as well as create your own localization keys to make custom text for multiple languages.
@@ -19,7 +31,7 @@ Here is an example of a correctly formatted key-value pair:
 
     HUB_SCREWDRIVER=A screwdriver
 
-Installing localization files
+Installing Localization Files
 ---
 
 To install a localization file, call the method
