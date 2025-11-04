@@ -15,9 +15,13 @@ Recommended downloads:
 Setting up BepInEx
 ---
 
-To install BepInEx, copy the files from the BepInEx download to the game's installation directory. For the Steam version, you can access it by selecting "Options > Browse Local Files" on
+To install BepInEx, copy the files from the BepInEx download to the game's installation directory. For the Steam version, you can access the installation directory by selecting "Options > Browse Local Files" on the game in your Steam library.
 
 ![Steam launcher showing "Browse Local Files" option](https://github.com/dubblebrick/roomod/wiki_img/browse-local-files.png)
+
+Then, launch the game to finish installing BepInEx. For The Room Three, you should be done here.
+
+For The Room or The Room Two, the game will either crash or freeze when you launch it. To fix this, go to the BepInEx config file (located at `BepInEx\config\BepInEx.cfg`) and scroll to the `Preloader.Entrypoint` section (should be all the way at the bottom). Then, change the "Type" option from `Application` to `MonoBehaviour`. The game should now run properly.
 
 Creating a project
 ---
