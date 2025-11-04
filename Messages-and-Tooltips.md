@@ -4,9 +4,9 @@ Triggering Messages
 Message Box
 ---
 
-Custom message boxes can be created at any time using the method
+Custom message boxes can be created at any time using the following method from any of the Roomod expansion libraries.
 
-    RoomodBase.CreateMessageBox(string message)
+    CreateMessageBox(string message)
 
 You can pass a string into the `message` parameter to display it, or pass in an existing or custom localization key. See [Custom Text Injection](custom-text-injection) for details on localization keys.
 
