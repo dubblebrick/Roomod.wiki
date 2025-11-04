@@ -1,6 +1,6 @@
 1. Home
 2. 
-    1. Getting started
-    2. [Messages and Text][]
+    1. [Getting Started](getting-started)
+    2. [Messages and Text](messages-and-text)
 3. API documentation
-    1. 
+    1. Roomod Base Methods
