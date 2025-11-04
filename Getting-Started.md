@@ -1,6 +1,3 @@
-Getting Started
-===
-
 This page will guide you through setting up a project for developing a plugin with Roomod.
 
 Required downloads:
