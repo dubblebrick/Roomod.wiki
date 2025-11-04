@@ -1,30 +1,3 @@
-Triggering Messages
-===
-
-Message Box
----
-
-Custom message boxes can be created at any time using the following method, which is available in all of the Roomod expansion modules.
-
-    CreateMessageBox(string message)
-
-You can pass a string into the `message` parameter to display it, or pass in an existing or custom localization key. See [Custom Text Injection](#custom-text-injection) for details on localization keys.
-
-Tutorial/Hint popup
----
-
-Tutorial and hint popups work very similarly to standard message boxes, with a couple of 
-
-Hint popups have a couple of extra quirks to them. They require a series of one or more keys in a path (see [Hint Paths](#hint-paths) for details on how these work), which each share a root identifier (known as the "hint root").
-
-Hints also have a timer before they appear, which can be fast (30 seconds), medium (60 seconds), or slow (90 seconds). Each hint in a series takes half as much time as the first. [verify for 1/2]
-
-To create a hint set, call
-
-    CreateHintSet(string hintRoot, HintManager.eHintSpeed speed)
-
-where `hintRoot` is the hint root, and `speed` is the hint speed as described above. There is no parameter for the number of hints, since that can easily be determined from the localization keys.
-
 Custom Text Injection
 ===
 
@@ -78,3 +51,32 @@ Localization Key Conventions
 Some conventions should be followed when creating custom localization keys to avoid overlap with other mods, and to make expanding mods simpler for other contributors.
 - Keys should be prefixed with an identifier, which is usually as simple as the name of the mod (may be abbreviated if necessary, but it should remain consistent for all keys).
 - If an object has both a message and a hint related to it, `_MESSAGE` should be added to the end of the message's key to denote it as the message while avoiding potential issues with key overlap.
+
+Triggering Custom Messages
+===
+
+Message Box
+---
+
+Custom message boxes can be created at any time using the CreateMessageBox(string message) [link to docs] method. Message boxes, unlike other popups in the game, wait for the player to click to dismiss the message. This means that message boxes lock the player's input until dismissed.
+
+[image]
+
+Tutorial/Hint popup
+---
+
+Tutorial and hint popups work very similarly to standard message boxes, with a couple of additional properties.
+
+Tutorial popups, in addition to the main text, have a title, which usually says "Tutorial" but can be customized to any string, either by overwriting the `HUD_TUTORIAL_TITLE` localization key or generating the popup with a different title string. Note that this title cannot be an empty string, as that causes the game to treat the popup as a hint instead and display it improperly. They also have a timer, which determines how long they appear on screen.
+
+Tutorial popups can be created using the CreateTutorialPopup(string, string, float) method [link to docs].
+
+[image]
+
+Hint popups have a couple of extra quirks to them. They require a series of one or more keys in a path (see [Hint Paths](#hint-paths) for details on how these work), which each share a root identifier (known as the "hint root").
+
+Hints also have a timer before they appear, which can be fast (30 seconds), medium (60 seconds), or slow (90 seconds). Each hint in a series takes half as much time as the first. [verify for 1/2]
+
+To register a hint set, call RegisterHintSet(string, HintManager.eHintSpeed) [link to docs]. The game is able to determine how many hints are in the set by simply looking at how many localization keys are defined.
+
+[image]
