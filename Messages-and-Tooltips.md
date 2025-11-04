@@ -10,10 +10,25 @@ Custom message boxes can be created at any time using the following method, whic
 
 You can pass a string into the `message` parameter to display it, or pass in an existing or custom localization key. See [Custom Text Injection](#custom-text-injection) for details on localization keys.
 
-Custom Text Injection
+Tutorial/Hint popup
 ---
 
-The Room games use localization keys to easily make text change depending on the game's language setting. Roomod contains a function hook that allows you to hijack these localization keys and replace them with custom strings per language, as well as create your own localization keys to make custom text for multiple languages.
+Tutorial and hint popups work very similarly to standard message boxes, with a couple of 
+
+Hint popups have a couple of extra quirks to them. They require a series of one or more keys in a path (see [Hint Paths](#hint-paths) for details on how these work), which each share a root identifier (known as the "hint root").
+
+Hints also have a timer before they appear, which can be fast (30 seconds), medium (60 seconds), or slow (90 seconds). Each hint in a series takes half as much time as the first. [verify for 1/2]
+
+To create a hint set, call
+
+    CreateHintSet(string hintRoot, HintManager.eHintSpeed speed)
+
+where `hintRoot` is the hint root, and `speed` is the hint speed as described above. There is no parameter for the number of hints, since that can easily be determined from the localization keys.
+
+Custom Text Injection
+===
+
+The Room games use localization keys to easily make text change depending on the game's language setting. Roomod contains a function hook that allows you to hijack these localization keys and replace them with custom strings per language, allowing you to easily replace nearly any text in the game. Additionally, you can create your own localization keys to make custom text for multiple languages.
 
 See [this spreadsheet](https://docs.google.com/spreadsheets/d/1t16va6qv8e2bDRM3_Y3wie7EJs7qzZ-m1qHmgjmsrpM/edit?usp=sharing) for a reference of what the localization keys correspond to in the English localization of each game.
 
@@ -45,3 +60,21 @@ For example, to install a localization file for English named "English.txt" and 
     Roomod.CreateCustomLocalization(Roomod.Languages.Language.English, "CustomLocalizations/English.txt")
 
 Note that, if you are modding The Room Two or The Room Three, you will have to explicitly reference `Roomod.Languages`, since the games' assemblies also contain a `Languages` type and that will take priority over the one from Roomod.
+
+Hint Paths
+---
+
+Hint paths are a series of localization keys that are used when giving hints to the player. Every key in a hint path must have the following format:
+
+    HINT_ROOT_H#
+
+where # is the index, beginning at 1 and counting up for each key in a hint path, and `HINT_ROOT` is the hint root, an identifier that corresponds to all of the hints as a set.
+
+For example, The Room Three has localization keys for `LHS_DRAWER_COVER_H1` through `LHS_DRAWER_COVER_H3`, which are hints for the drawer on the table at the start of the Lighthouse chapter. The hint root in this case is `LHS_DRAWER_COVER`, and the hint set contains 3 hints.
+
+Localization Key Conventions
+---
+
+Some conventions should be followed when creating custom localization keys to avoid overlap with other mods, and to make expanding mods simpler for other contributors.
+- Keys should be prefixed with an identifier, which is usually as simple as the name of the mod (may be abbreviated if necessary, but it should remain consistent for all keys).
+- If an object has both a message and a hint related to it, `_MESSAGE` should be added to the end of the message's key to denote it as the message while avoiding potential issues with key overlap.
