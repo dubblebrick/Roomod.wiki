@@ -5,6 +5,8 @@ The Room games use localization keys to easily make text change depending on the
 
 See [this spreadsheet](https://docs.google.com/spreadsheets/d/1t16va6qv8e2bDRM3_Y3wie7EJs7qzZ-m1qHmgjmsrpM/edit?usp=sharing) for a reference of what the localization keys correspond to in the English localization of each game.
 
+The languages supported by the Room games are English, Spanish, French, German, Italian, and Portuguese. Additionally, The Room Three adds support for Russian and Turkish.
+
 Localization Files
 ---
 
