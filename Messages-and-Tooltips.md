@@ -4,13 +4,13 @@ Triggering Messages
 Message Box
 ---
 
-Custom message boxes can be created at any time using the following method from any of the Roomod expansion libraries.
+Custom message boxes can be created at any time using the following method, which is available in all of the Roomod expansion modules.
 
     CreateMessageBox(string message)
 
-You can pass a string into the `message` parameter to display it, or pass in an existing or custom localization key. See [Custom Text Injection](custom-text-injection) for details on localization keys.
+You can pass a string into the `message` parameter to display it, or pass in an existing or custom localization key. See [Custom Text Injection](#injection) for details on localization keys.
 
-Custom Text Injection
+Custom Text Injection {#injection}
 ===
 
 The Room games use localization keys to easily make text change depending on the game's language setting. Roomod contains a function hook that allows you to hijack these localization keys and replace them with custom strings per language, as well as create your own localization keys to make custom text for multiple languages.
@@ -38,10 +38,10 @@ To install a localization file, call the method
 
     Roomod.CreateCustomLocalization(Language lang, string path)
 
-where `lang` is a value from the `Roomod.Languages.Language` enum and `path` is a string containing the path to the localization file. This path starts at `[game directory]\BepInEx\plugins`, so all localization files must be placed in that directory or a subdirectory.
+where `lang` is a value from the `Roomod.Languages.Language` enum and `path` is a string containing the path to the localization file. This path starts at `[game directory]\BepInEx\plugins`, so all localization files must be placed in that directory or a subdirectory. It is recommended to place any calls to this method in the `Awake()` method for your plugin, which runs when the game is loaded, to ensure the custom localizations are always available and to avoid duplicated custom localizations.
 
-For example, if I made a localization file for English, named it `English.txt`, and placed it directly in the plugins directory, I would install it like this:
+For example, to install a localization file for English named "English.txt" and located in a subdirectory of the plugins directory named "CustomLocalizations," the method call would look like this:
 
-    Roomod.CreateCustomLocalization(Roomod.Languages.Language.English, "English.txt")
+    Roomod.CreateCustomLocalization(Roomod.Languages.Language.English, "CustomLocalizations/English.txt")
 
-Note that you will likely have to directly reference `Roomod.Languages`, since the games' assemblies also contain a `Languages` type and that will take priority over the one from Roomod.
+Note that, if you are modding The Room Two or The Room Three, you will have to explicitly reference `Roomod.Languages`, since the games' assemblies also contain a `Languages` type and that will take priority over the one from Roomod.
