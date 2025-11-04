@@ -17,7 +17,7 @@ Setting up BepInEx
 
 To install BepInEx, copy the files from the BepInEx download to the game's installation directory. For the Steam version, you can access the installation directory by selecting "Options > Browse Local Files" on the game in your Steam library.
 
-![Steam launcher showing "Browse Local Files" option](https://github.com/dubblebrick/roomod/wiki_img/browse-local-files.png)
+![Steam launcher showing "Browse Local Files" option](https://github.com/dubblebrick/Roomod/blob/main/wiki_img/browse-local-files.png?raw=true)
 
 Then, launch the game to finish installing BepInEx. For The Room Three, you should be done here.
 
