@@ -12,6 +12,13 @@ Recommended downloads:
 - [AssetRipper](https://assetripper.github.io/AssetRipper/articles/Downloads.html)
 - Unity editor (the latest stable release should work)
 
+Setting up BepInEx
+---
+
+To install BepInEx, copy the files from the BepInEx download to the game's installation directory. For the Steam version, you can access it by selecting "Options > Browse Local Files" on
+
+![Steam launcher showing "Browse Local Files" option](https://github.com/dubblebrick/roomod/wiki_img/browse-local-files.png)
+
 Creating a project
 ---
 
@@ -22,7 +29,7 @@ We'll create a new project with the BepInEx 5 template. This template will alrea
 Replace `<Name>` with the name for your project and `<UnityVer>` with the Unity version of the game. The Unity versions for the Room games are:
 - The Room: 4.5.0
 - The Room Two: 5.3.4
-- The Room Three: 2017.3.0
+- The Room Three: 2017.4.40
 
 Note that the "net35" in the command is setting the build target as .NET Framework 3.5, so note that features from any later .NET versions will be unavailable. 
 
