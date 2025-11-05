@@ -5,7 +5,7 @@ Required downloads:
 - [The latest version of BepInEx 5](https://github.com/BepInEx/BepInEx/releases/latest) (specifically, the Windows x86 version)
 - An IDE for developing C# (this guide is written with Visual Studio 2022 in mind)
 - [BepInEx development templates](https://nuget.bepinex.dev/packages/bepinex.templates/2.0.0-be.4)
-- [The latest release of Roomod](https://github.com/dubblebrick/Roomod/releases/latest), including both the base module and the relevant extension module.
+- [The latest release of Roomod](https://github.com/dubblebrick/Roomod/releases/latest) corresponding to the target game.
 
 Recommended downloads:
 - A .NET decompiler, such as [dotPeek](https://www.jetbrains.com/decompiler) or [dnSpy](https://github.com/dnSpy/dnSpy/releases) (no longer maintained)
