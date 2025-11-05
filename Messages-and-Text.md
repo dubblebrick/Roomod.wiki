@@ -60,7 +60,7 @@ Triggering Custom Messages
 Message Box
 ---
 
-Custom message boxes can be created at any time using the CreateMessageBox(string message) [link to docs] method. Message boxes, unlike other popups in the game, wait for the player to click to dismiss the message. This means that message boxes lock the player's input until dismissed.
+Custom message boxes can be created at any time using the [CreateMessageBox()][1] method. Message boxes, unlike other popups in the game, wait for the player to click to dismiss the message. This means that message boxes lock the player's input until dismissed.
 
 [image]
 
@@ -71,7 +71,7 @@ Tutorial and hint popups work very similarly to standard message boxes, with a c
 
 Tutorial popups have a title, which usually says "Tutorial," but can be easily customized to any string. This is done either by overwriting the `HUD_TUTORIAL_TITLE` localization key, or by generating the popup with a different title string (TR3 only). These popups also have a timer, which determines how long they appear on screen.
 
-Tutorial popups can be created using the CreateTutorialPopup() method [link to docs].
+Tutorial popups can be created using the [CreateTutorialPopup()][2] method.
 
 [image TBA]
 
@@ -79,6 +79,10 @@ Hint popups have a couple of extra quirks to them. They require a series of one 
 
 Hints also have a timer before they appear, which can be fast (30 seconds), medium (60 seconds), or slow (90 seconds). Each hint in a series after the first takes half as much time (so 15 seconds, 30 seconds, or 45 seconds).
 
-To register a hint set, use the RegisterHintSet() [link to docs] method. The game is able to determine how many hints are in the set by simply looking at how many localization keys are defined. This will set your custom hint set as the next hint to appear.
+To register a hint set, use the [RegisterHintSet()][3] method. The game is able to determine how many hints are in the set by simply looking at how many localization keys are defined. This will set your custom hint set as the next hint to appear.
 
 [image TBA]
+
+[1]: https://github.com/dubblebrick/Roomod/wiki/common-methods#createmessagebox
+[2]: https://github.com/dubblebrick/Roomod/wiki/common-methods#createtutorialpopup
+[3]: https://github.com/dubblebrick/Roomod/wiki/common-methods#registerhintset
