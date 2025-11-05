@@ -69,14 +69,16 @@ Tutorial/Hint popup
 
 Tutorial and hint popups work very similarly to standard message boxes, with a couple of additional properties.
 
-Tutorial popups have a title, which usually says "Tutorial," but can be easily customized to any string. This is done either by overwriting the `HUD_TUTORIAL_TITLE` localization key or generating the popup with a different title string (the second method is not available in TR1). Note that this title cannot be an empty string, as that causes the game to treat the popup as a hint instead and display it improperly. They also have a timer, which determines how long they appear on screen.
+Tutorial popups have a title, which usually says "Tutorial," but can be easily customized to any string. This is done either by overwriting the `HUD_TUTORIAL_TITLE` localization key, or by generating the popup with a different title string (TR3 only). These popups also have a timer, which determines how long they appear on screen.
 
 Tutorial popups can be created using the CreateTutorialPopup() method [link to docs].
 
-[image]
+[image TBA]
 
 Hint popups have a couple of extra quirks to them. They require a series of one or more keys in a path (see [Hint Paths](#hint-paths) for details on how these work), which each share a root identifier (known as the "hint root").
 
-Hints also have a timer before they appear, which can be fast (30 seconds), medium (60 seconds), or slow (90 seconds). Each hint in a series takes half as much time as the first. [verify for TR2]
+Hints also have a timer before they appear, which can be fast (30 seconds), medium (60 seconds), or slow (90 seconds). Each hint in a series after the first takes half as much time (so 15 seconds, 30 seconds, or 45 seconds).
 
-To register a hint set, call RegisterHintSet() [link to docs]. The game is able to determine how many hints are in the set by simply looking at how many localization keys are defined.
+To register a hint set, use the RegisterHintSet() [link to docs] method. The game is able to determine how many hints are in the set by simply looking at how many localization keys are defined. This will set your custom hint set as the next hint to appear.
+
+[image TBA]
