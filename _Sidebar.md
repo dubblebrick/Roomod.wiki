@@ -5,4 +5,5 @@
 3. Roomod API documentation
     1. [Base Methods](base-methods)
     2. [Common Methods](common-methods)
-    3. [TR2 Specific Methods](tr2-specific-methods)
+    3. [Exceptions](exceptions)
+    4. [TR2 Specific Methods](tr2-specific-methods)
