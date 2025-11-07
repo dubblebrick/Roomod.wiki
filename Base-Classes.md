@@ -28,7 +28,7 @@ Inheritance: [System.Object][1] -> [System.Exception][2] -> [System.IO.IOExcepti
     public InvalidLocalizationException(string message, string source)
 
 - `message` - The main exception message.
-- `source` - The file or localization key that resulted in this exception
+- `source` - The localization key that resulted in this exception
 
 [1]: https://learn.microsoft.com/en-us/dotnet/api/system.object?view=netframework-3.5
 [2]: https://learn.microsoft.com/en-us/dotnet/api/system.exception?view=netframework-3.5
