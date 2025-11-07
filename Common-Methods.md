@@ -8,11 +8,11 @@ TR1
 
 **Declaration**
 
-    void CreateMessageBox(string text)
+    public static void CreateMessageBox(string text)
 
 Creates a message box on screen. The message box will remain until the player clicks, and as a result it locks their inputs until they do so.
 
-![TR1 message box](https://github.com/dubblebrick/Roomod/blob/main/wiki_img/tr1_messagebox.jpg?raw=true)
+<img src="https://github.com/dubblebrick/Roomod/blob/main/wiki_img/tr1_messagebox.jpg?raw=true" alt="TR1 message box" width="75%"/>
 
 **Parameters**
 
@@ -23,7 +23,7 @@ TR2/TR3
 
 **Declaration**
 
-    void CreateMessageBox(string text, MessageBox.BoxPosition position = MessageBox.BoxPosition.Bottom)
+    public static void CreateMessageBox(string text, MessageBox.BoxPosition position = MessageBox.BoxPosition.Bottom)
 
 **Parameters**
 
@@ -47,7 +47,7 @@ TR1/TR2
 
 **Declaration**
 
-    void CreateTutorialPopup(string text, float time = 8f)
+    public static void CreateTutorialPopup(string text, float time = 8f)
 
 - `text` - The main text of the tutorial popup. Accepts localization keys.
 - `time` - The amount of time, in seconds, the popup will remain on screen for.
@@ -57,7 +57,7 @@ TR3
 
 **Declaration**
 
-    void CreateTutorialPopup(string text, float time = 8f, string title = "HUD_TUTORIAL_TITLE")
+    public static void CreateTutorialPopup(string text, float time = 8f, string title = "HUD_TUTORIAL_TITLE")
 
 **Parameters**
 
@@ -71,7 +71,7 @@ RegisterHintSet
 
 **Declaration**
 
-    void RegisterHintSet(string hintRoot, HintManager.eHintSpeed speed)
+    public static void RegisterHintSet(string hintRoot, HintManager.eHintSpeed speed)
 
 Creates and registers a set of hints, which will be displayed to the player in order with a fixed amount of time between them.
 
