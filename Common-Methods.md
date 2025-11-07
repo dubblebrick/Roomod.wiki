@@ -3,14 +3,14 @@ These methods are available in all extension modules. Since they directly interf
 CreateMessageBox
 ===
 
+Creates a message box on screen. The message box will remain until the player clicks, and as a result it locks their inputs until they do so.
+
 TR1
 ---
 
 **Declaration**
 
     public static void CreateMessageBox(string text)
-
-Creates a message box on screen. The message box will remain until the player clicks, and as a result it locks their inputs until they do so.
 
 <img src="https://github.com/dubblebrick/Roomod/blob/main/wiki_img/tr1_messagebox.jpg?raw=true" alt="TR1 message box" width="75%"/>
 
