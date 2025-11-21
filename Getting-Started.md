@@ -10,7 +10,9 @@ Required downloads:
 Recommended downloads:
 - A .NET decompiler, such as [dotPeek](https://www.jetbrains.com/decompiler) or [dnSpy](https://github.com/dnSpy/dnSpy/releases) (no longer maintained)
 - [AssetRipper](https://assetripper.github.io/AssetRipper/articles/Downloads.html)
-- Unity editor (the latest stable release should work)
+- Unity editor (the latest stable release should work, though you might have better results using a legacy editor corresponding to the game's Unity verison)
+
+You'll also need the PC version of whichever game you want to develop mods for. Modding any other version is much more difficult and not supported by Roomod.
 
 Setting up BepInEx
 ---
