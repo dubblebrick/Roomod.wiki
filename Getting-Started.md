@@ -10,7 +10,7 @@ Required downloads:
 Recommended downloads:
 - A .NET decompiler, such as [dotPeek](https://www.jetbrains.com/decompiler) or [dnSpy](https://github.com/dnSpy/dnSpy/releases) (no longer maintained)
 - [AssetRipper](https://assetripper.github.io/AssetRipper/articles/Downloads.html)
-- Unity editor (the latest stable release should work, though you might have better results using a legacy editor corresponding to the game's Unity verison)
+- Unity editor (the latest stable release should work, though you might have better results using a legacy editor corresponding to the game's Unity verison). You can download current or LTS versions [here](https://unity.com/releases/editor/archive) and legacy releases (4.x or older) [here](https://discussions.unity.com/t/early-unity-versions-downloads/927331).
 
 You'll also need the PC version of whichever game you want to develop mods for. Modding any other version is much more difficult and not supported by Roomod.
 
