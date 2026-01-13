@@ -39,4 +39,17 @@ Using this method to check a localization key is discouraged, as `Localization.G
 
 Boolean - `true` if any localization dictionary contained the specified key; `false` otherwise.
 
+Log
+===
+
+**Declaration**
+
+    public static void Log(string msg)
+
+Outputs a message to the debug channel of the Unity log, but only if `DebugEnable` is set to true in the Roomod config.
+
+**Parameters**
+
+- `msg` - The message to print to the log.
+
 [2]: https://github.com/dubblebrick/Roomod/wiki/exceptions#invalidlocalizationexception
