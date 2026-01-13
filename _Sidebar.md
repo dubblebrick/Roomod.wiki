@@ -2,6 +2,7 @@
 2. Developing with Roomod
     1. [Getting Started](getting-started)
     2. [Messages and Text](messages-and-text)
+    3. [Debugging](debug-options)
 3. Roomod API documentation
     1. Roomod Base
         1. [Static Methods](base-methods)
